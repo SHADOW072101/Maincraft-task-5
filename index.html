@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>miniMart • e‑commerce catalog</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <h1><i class="fas fa-bolt" style="margin-right: 6px;"></i>miniMart</h1>
+        </div>
+        <div class="search-wrapper">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search-input" placeholder="Search products, brands...">
+            <button id="search-btn"><i class="fas fa-arrow-right"></i> Go</button>
+        </div>
+        <div class="cart-icon" id="cart-toggle">
+            <i class="fas fa-shopping-bag"></i>
+            <span>Cart</span>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Filter & Sort Bar -->
+    <div class="filter-bar">
+        <div class="category-filters" id="category-buttons">
+            <!-- dynamic category buttons injected -->
+        </div>
+        <div class="sort-section">
+            <label for="sort-select"><i class="fas fa-arrow-up-wide-short"></i> Sort:</label>
+            <select id="sort-select">
+                <option value="default">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A-Z</option>
+                <option value="name-desc">Name: Z-A</option>
+            </select>
+            <button class="clear-btn" id="clear-filters"><i class="fas fa-rotate-left"></i> Clear</button>
+        </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="product-grid">
+        <!-- dynamically populated -->
+    </div>
+
+    <!-- Pagination -->
+    <div id="pagination" class="pagination-container"></div>
+    <div class="footer-note">Free E‑commerce API • 50+ products</div>
+</div>
+
+<!-- Cart Drawer -->
+<div class="overlay" id="overlay"></div>
+<div class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header">
+        <h3>Your cart</h3>
+        <button class="close-drawer" id="close-cart"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+        <!-- dynamic cart items -->
+    </div>
+    <div class="cart-total" id="cart-total">Total: $0.00</div>
+    <div class="cart-actions">
+        <button class="btn-outline" id="clear-cart-btn">Clear</button>
+        <button class="btn-primary" id="checkout-btn"><i class="fas fa-lock"></i> Checkout</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
